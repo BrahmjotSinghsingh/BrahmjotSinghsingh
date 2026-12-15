@@ -4,8 +4,6 @@
 - 🌱 I’m currently learning **NLP & Data Processing**
 
 - 📫 Reach me at **brahmjotsingh0012@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
 
